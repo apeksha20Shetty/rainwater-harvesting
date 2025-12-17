@@ -1,0 +1,91 @@
+:root {
+    --bg-color: white;
+    --text-color: black;
+    --header-bg: linear-gradient(135deg,#4facfe 0%,#00f2fe 100%);
+    --header-text: #ffffff;
+    --header-padding: 12px 18px;
+    --header-radius: 14px;
+    --header-shadow: 0 8px 20px rgba(31, 38, 135, 0.15);
+}
+
+.dark {
+    --bg-color: black;
+    --text-color: white;
+    --header-bg: linear-gradient(135deg,#0f1724 0%,#1f4068 100%);
+    --header-text: #ffffff;
+    --header-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#theme-toggle {
+    padding: 6px 10px;
+    background-color: rgba(255,255,255,0.12);
+    color: var(--header-text);
+    border: 1px solid rgba(255,255,255,0.18);
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    vertical-align: middle;
+    margin-left: 12px;
+}
+
+header {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: var(--header-padding);
+    background: var(--header-bg);
+    color: var(--header-text);
+    border-radius: var(--header-radius);
+    box-shadow: var(--header-shadow);
+    font-weight: 600;
+}
+
+/* Make the toggle visually lighter in light mode */
+.dark #theme-toggle {
+    background-color: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.16);
+}
+
+/* Small responsive tweak */
+@media (max-width:520px){
+    header{padding:8px 10px;font-size:0.95rem}
+    #theme-toggle{margin-left:8px;padding:6px 8px}
+}
+
+h1, h2 {
+    color: darkblue;
+}
+
+.container {
+    display: flex;
+    margin: auto;
+    padding: 30px;
+    border: 0 solid blueviolet ;
+    border-width: 2px ;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    margin: auto;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    background-color: burlywood;
+}
+button:hover {
+    cursor: pointer;
+    background-color:cadetblue;
+}
